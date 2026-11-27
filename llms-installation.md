@@ -11,7 +11,7 @@ install, no API key to create, and no account to authorize.
 - Authentication: none
 - Protocol version: `2025-11-25`
 - Runtime server version: `1.1.1`
-- Registry metadata version: `1.1.1`
+- Registry metadata version: `1.1.2`
 
 When a client asks for a JSON configuration, use:
 

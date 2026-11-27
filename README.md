@@ -28,7 +28,8 @@ LifeVerse 产品发现 MCP 是一个公开、只读、无需登录的远程服�
 | Authentication | None |
 | Human guide | https://lifeverse.gufreelancer.com/mcp |
 | Official Registry name | `com.gufreelancer.lifeverse/public-catalog` |
-| Current version | `1.1.1` |
+| Runtime server version | `1.1.1` |
+| Registry metadata version | `1.1.2` |
 
 Generic client configuration:
 
