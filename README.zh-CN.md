@@ -2,6 +2,8 @@
 
 [简体中文](README.zh-CN.md) · [English](README.md)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lifeversegu-lifeverse-mcp-f0a6de6b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lifeversegu-lifeverse-mcp-f0a6de6b)
+
 <p align="center">
   <img src="assets/icon.png" width="160" height="160" alt="LifeVerse 产品发现" />
 </p>
